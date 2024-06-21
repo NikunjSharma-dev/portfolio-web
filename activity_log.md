@@ -5,3 +5,4 @@
 - `2024-06-20 13:48:24 +0530` — adjust logging output
 - `2024-06-21 14:42:28 +0530` — fix off-by-one bug
 - `2024-06-21 15:41:22 +0530` — update project cards and links
+- `2024-06-21 17:02:11 +0530` — clean up css utility classes
