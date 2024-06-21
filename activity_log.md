@@ -7,3 +7,4 @@
 - `2024-06-21 15:41:22 +0530` — update project cards and links
 - `2024-06-21 17:02:11 +0530` — clean up css utility classes
 - `2024-06-21 18:04:57 +0530` — polish documentation notes
+- `2024-06-21 18:19:18 +0530` — tighten validation checks
