@@ -11,3 +11,4 @@
 - `2024-06-21 18:38:33 +0530` — update project cards and links
 - `2024-06-21 18:55:44 +0530` — reorganize module structure
 - `2024-06-21 20:02:53 +0530` — fix edge case
+- `2024-06-21 20:47:11 +0530` — clean up css utility classes
