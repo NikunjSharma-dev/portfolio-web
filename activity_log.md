@@ -4,3 +4,4 @@
 - `2024-06-20 13:13:26 +0530` — refactor helper logic
 - `2024-06-20 13:48:24 +0530` — adjust logging output
 - `2024-06-21 14:42:28 +0530` — fix off-by-one bug
+- `2024-06-21 15:41:22 +0530` — update project cards and links
