@@ -9,3 +9,4 @@
 - `2024-06-21 18:04:57 +0530` — polish documentation notes
 - `2024-06-21 18:19:18 +0530` — tighten validation checks
 - `2024-06-21 18:38:33 +0530` — update project cards and links
+- `2024-06-21 18:55:44 +0530` — reorganize module structure
