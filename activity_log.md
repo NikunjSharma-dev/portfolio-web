@@ -24,3 +24,4 @@
 - `2024-07-01 17:25:34 +0530` — fix off-by-one bug
 - `2024-07-01 18:06:21 +0530` — fix edge case
 - `2024-07-01 19:18:55 +0530` — improve error messages
+- `2024-07-01 20:29:09 +0530` — reorganize module structure
