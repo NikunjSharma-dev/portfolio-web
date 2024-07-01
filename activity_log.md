@@ -16,3 +16,4 @@
 - `2024-06-22 14:50:08 +0530` — update notes
 - `2024-06-26 12:42:27 +0530` — clean up css utility classes
 - `2024-06-26 13:43:05 +0530` — clean up formatting
+- `2024-07-01 11:47:21 +0530` — simplify config handling
