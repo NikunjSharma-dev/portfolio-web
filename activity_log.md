@@ -22,3 +22,4 @@
 - `2024-07-01 15:08:07 +0530` — update notes
 - `2024-07-01 16:27:00 +0530` — tweak responsive mobile spacing
 - `2024-07-01 17:25:34 +0530` — fix off-by-one bug
+- `2024-07-01 18:06:21 +0530` — fix edge case
