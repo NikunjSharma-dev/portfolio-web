@@ -26,3 +26,4 @@
 - `2024-07-01 19:18:55 +0530` — improve error messages
 - `2024-07-01 20:29:09 +0530` — reorganize module structure
 - `2024-07-11 09:37:16 +0530` — clean up formatting
+- `2024-07-11 10:15:39 +0530` — tweak responsive mobile spacing
