@@ -33,3 +33,4 @@
 - `2024-07-14 13:34:11 +0530` — add benchmark notes
 - `2024-07-14 14:17:07 +0530` — update todo checklist
 - `2024-07-14 15:10:47 +0530` — clean up css utility classes
+- `2024-07-14 15:50:16 +0530` — polish documentation notes
