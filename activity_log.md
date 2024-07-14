@@ -30,3 +30,4 @@
 - `2024-07-11 10:43:15 +0530` — adjust logging output
 - `2024-07-14 11:27:10 +0530` — tweak responsive mobile spacing
 - `2024-07-14 12:09:19 +0530` — update project cards and links
+- `2024-07-14 13:34:11 +0530` — add benchmark notes
