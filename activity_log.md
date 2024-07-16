@@ -41,3 +41,4 @@
 - `2024-07-16 15:39:56 +0530` — add benchmark notes
 - `2024-07-16 15:54:26 +0530` — improve error messages
 - `2024-07-16 17:06:18 +0530` — adjust logging output
+- `2024-07-16 18:23:21 +0530` — compress static asset metadata
