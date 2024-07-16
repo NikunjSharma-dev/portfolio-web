@@ -40,3 +40,4 @@
 - `2024-07-16 14:45:17 +0530` — fix edge case
 - `2024-07-16 15:39:56 +0530` — add benchmark notes
 - `2024-07-16 15:54:26 +0530` — improve error messages
+- `2024-07-16 17:06:18 +0530` — adjust logging output
