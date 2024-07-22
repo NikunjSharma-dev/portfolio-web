@@ -48,3 +48,4 @@
 - `2024-07-19 15:04:16 +0530` — update notes
 - `2024-07-19 15:22:10 +0530` — fix edge case
 - `2024-07-19 16:55:40 +0530` — improve error messages
+- `2024-07-22 17:49:12 +0530` — compress static asset metadata
