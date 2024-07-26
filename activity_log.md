@@ -50,3 +50,4 @@
 - `2024-07-19 16:55:40 +0530` — improve error messages
 - `2024-07-22 17:49:12 +0530` — compress static asset metadata
 - `2024-07-22 19:35:57 +0530` — update project cards and links
+- `2024-07-26 13:59:43 +0530` — polish documentation notes
