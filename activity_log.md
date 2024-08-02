@@ -52,3 +52,4 @@
 - `2024-07-22 19:35:57 +0530` — update project cards and links
 - `2024-07-26 13:59:43 +0530` — polish documentation notes
 - `2024-08-02 11:27:53 +0530` — fix off-by-one bug
+- `2024-08-02 11:59:51 +0530` — reorganize module structure
