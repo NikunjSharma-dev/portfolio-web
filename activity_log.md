@@ -54,3 +54,4 @@
 - `2024-08-02 11:27:53 +0530` — fix off-by-one bug
 - `2024-08-02 11:59:51 +0530` — reorganize module structure
 - `2024-08-06 16:31:04 +0530` — compress static asset metadata
+- `2024-08-06 17:26:42 +0530` — fix edge case
