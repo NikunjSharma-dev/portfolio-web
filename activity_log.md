@@ -57,3 +57,4 @@
 - `2024-08-06 17:26:42 +0530` — fix edge case
 - `2024-08-06 17:38:01 +0530` — reorganize module structure
 - `2024-08-06 18:37:27 +0530` — compress static asset metadata
+- `2024-08-06 18:48:26 +0530` — refactor helper logic
