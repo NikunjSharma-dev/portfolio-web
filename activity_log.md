@@ -60,3 +60,4 @@
 - `2024-08-06 18:48:26 +0530` — refactor helper logic
 - `2024-08-06 19:02:24 +0530` — improve error messages
 - `2024-08-06 20:22:15 +0530` — update todo checklist
+- `2024-08-09 13:56:37 +0530` — polish documentation notes
