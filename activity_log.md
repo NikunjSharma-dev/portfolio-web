@@ -67,3 +67,4 @@
 - `2024-08-16 13:42:02 +0530` — clean up css utility classes
 - `2024-08-16 14:05:29 +0530` — update project cards and links
 - `2024-08-16 14:56:55 +0530` — misc updates
+- `2024-08-16 15:56:38 +0530` — simplify config handling
