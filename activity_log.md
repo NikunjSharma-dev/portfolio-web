@@ -70,3 +70,4 @@
 - `2024-08-16 15:56:38 +0530` — simplify config handling
 - `2024-08-16 17:11:41 +0530` — clean up css utility classes
 - `2024-08-16 18:13:13 +0530` — compress static asset metadata
+- `2024-08-16 18:42:10 +0530` — fix edge case
