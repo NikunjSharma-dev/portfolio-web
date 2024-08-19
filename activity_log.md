@@ -71,3 +71,4 @@
 - `2024-08-16 17:11:41 +0530` — clean up css utility classes
 - `2024-08-16 18:13:13 +0530` — compress static asset metadata
 - `2024-08-16 18:42:10 +0530` — fix edge case
+- `2024-08-19 15:39:39 +0530` — update project cards and links
