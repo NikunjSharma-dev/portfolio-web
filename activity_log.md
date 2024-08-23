@@ -73,3 +73,4 @@
 - `2024-08-16 18:42:10 +0530` — fix edge case
 - `2024-08-19 15:39:39 +0530` — update project cards and links
 - `2024-08-19 17:07:51 +0530` — misc updates
+- `2024-08-23 13:08:44 +0530` — fix edge case
