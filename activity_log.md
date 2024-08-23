@@ -75,3 +75,4 @@
 - `2024-08-19 17:07:51 +0530` — misc updates
 - `2024-08-23 13:08:44 +0530` — fix edge case
 - `2024-08-23 13:31:39 +0530` — polish documentation notes
+- `2024-08-23 14:50:01 +0530` — update notes
