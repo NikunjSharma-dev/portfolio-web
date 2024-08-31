@@ -80,3 +80,4 @@
 - `2024-08-31 11:26:22 +0530` — compress static asset metadata
 - `2024-08-31 12:51:33 +0530` — minor cleanup
 - `2024-08-31 13:21:20 +0530` — update todo checklist
+- `2024-08-31 14:14:55 +0530` — improve error messages
