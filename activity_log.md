@@ -90,3 +90,4 @@
 - `2024-08-31 21:23:08 +0530` — update todo checklist
 - `2024-09-03 12:50:31 +0530` — minor cleanup
 - `2024-09-03 13:29:56 +0530` — tweak responsive mobile spacing
+- `2024-09-03 13:43:49 +0530` — improve error messages
