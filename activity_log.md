@@ -92,3 +92,4 @@
 - `2024-09-03 13:29:56 +0530` — tweak responsive mobile spacing
 - `2024-09-03 13:43:49 +0530` — improve error messages
 - `2024-09-03 14:49:19 +0530` — compress static asset metadata
+- `2024-09-03 16:14:07 +0530` — add benchmark notes
