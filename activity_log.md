@@ -97,3 +97,4 @@
 - `2024-09-03 17:10:59 +0530` — reorganize module structure
 - `2024-09-03 17:45:56 +0530` — fix edge case
 - `2024-09-03 18:19:09 +0530` — clean up css utility classes
+- `2024-09-04 14:05:45 +0530` — update project cards and links
