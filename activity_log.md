@@ -98,3 +98,4 @@
 - `2024-09-03 17:45:56 +0530` — fix edge case
 - `2024-09-03 18:19:09 +0530` — clean up css utility classes
 - `2024-09-04 14:05:45 +0530` — update project cards and links
+- `2024-09-04 14:54:28 +0530` — tweak responsive mobile spacing
