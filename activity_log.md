@@ -101,3 +101,4 @@
 - `2024-09-04 14:54:28 +0530` — tweak responsive mobile spacing
 - `2024-09-04 16:07:18 +0530` — refactor helper logic
 - `2024-09-12 12:10:37 +0530` — improve error messages
+- `2024-09-12 16:11:55 +0530` — fix edge case
