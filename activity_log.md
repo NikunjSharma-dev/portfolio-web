@@ -103,3 +103,4 @@
 - `2024-09-12 12:10:37 +0530` — improve error messages
 - `2024-09-12 16:11:55 +0530` — fix edge case
 - `2024-09-16 13:53:39 +0530` — improve error messages
+- `2024-09-16 14:16:45 +0530` — update notes
