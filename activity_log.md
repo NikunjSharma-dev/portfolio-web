@@ -105,3 +105,4 @@
 - `2024-09-16 13:53:39 +0530` — improve error messages
 - `2024-09-16 14:16:45 +0530` — update notes
 - `2024-09-19 11:20:39 +0530` — add benchmark notes
+- `2024-09-19 12:41:13 +0530` — polish documentation notes
