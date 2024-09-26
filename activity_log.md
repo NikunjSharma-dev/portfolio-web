@@ -115,3 +115,4 @@
 - `2024-09-26 16:07:09 +0530` — reorganize module structure
 - `2024-09-26 16:58:26 +0530` — update notes
 - `2024-09-26 18:21:53 +0530` — update todo checklist
+- `2024-09-26 19:42:13 +0530` — fix edge case
