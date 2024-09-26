@@ -116,3 +116,4 @@
 - `2024-09-26 16:58:26 +0530` — update notes
 - `2024-09-26 18:21:53 +0530` — update todo checklist
 - `2024-09-26 19:42:13 +0530` — fix edge case
+- `2024-09-26 21:08:02 +0530` — fix off-by-one bug
