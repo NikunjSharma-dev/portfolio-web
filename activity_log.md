@@ -118,3 +118,4 @@
 - `2024-09-26 19:42:13 +0530` — fix edge case
 - `2024-09-26 21:08:02 +0530` — fix off-by-one bug
 - `2025-05-09 14:53:13 +0530` — refactor helper logic
+- `2025-05-15 20:38:56 +0530` — tweak responsive mobile spacing
