@@ -123,3 +123,4 @@
 - `2025-05-16 12:25:28 +0530` — improve error messages
 - `2025-05-20 12:26:29 +0530` — clean up css utility classes
 - `2025-05-21 12:19:23 +0530` — fix off-by-one bug
+- `2025-05-21 14:26:16 +0530` — simplify config handling
