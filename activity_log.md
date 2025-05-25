@@ -125,3 +125,4 @@
 - `2025-05-21 12:19:23 +0530` — fix off-by-one bug
 - `2025-05-21 14:26:16 +0530` — simplify config handling
 - `2025-05-25 10:20:43 +0530` — fix edge case
+- `2025-05-25 11:58:27 +0530` — update project cards and links
