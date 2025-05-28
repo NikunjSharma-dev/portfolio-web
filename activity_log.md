@@ -128,3 +128,4 @@
 - `2025-05-25 11:58:27 +0530` — update project cards and links
 - `2025-05-28 10:44:15 +0530` — fix edge case
 - `2025-05-28 12:09:17 +0530` — compress static asset metadata
+- `2025-05-28 13:22:15 +0530` — clean up formatting
