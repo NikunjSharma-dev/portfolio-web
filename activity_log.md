@@ -132,3 +132,4 @@
 - `2025-05-28 15:50:44 +0530` — update project cards and links
 - `2025-05-28 15:56:59 +0530` — fix off-by-one bug
 - `2025-05-28 16:46:00 +0530` — tweak responsive mobile spacing
+- `2025-05-28 17:53:31 +0530` — clean up css utility classes
