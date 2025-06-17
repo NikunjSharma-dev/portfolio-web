@@ -134,3 +134,4 @@
 - `2025-05-28 16:46:00 +0530` — tweak responsive mobile spacing
 - `2025-05-28 17:53:31 +0530` — clean up css utility classes
 - `2025-06-17 15:09:27 +0530` — adjust logging output
+- `2025-06-17 15:54:36 +0530` — polish documentation notes
