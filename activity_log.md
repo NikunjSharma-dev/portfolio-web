@@ -136,3 +136,4 @@
 - `2025-06-17 15:09:27 +0530` — adjust logging output
 - `2025-06-17 15:54:36 +0530` — polish documentation notes
 - `2025-06-17 17:57:25 +0530` — misc updates
+- `2025-06-17 18:44:28 +0530` — simplify config handling
