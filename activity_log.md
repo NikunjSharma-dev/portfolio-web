@@ -140,3 +140,4 @@
 - `2025-06-17 19:05:51 +0530` — adjust logging output
 - `2025-06-19 15:31:44 +0530` — update todo checklist
 - `2025-06-19 16:24:32 +0530` — clean up css utility classes
+- `2025-06-25 14:41:27 +0530` — fix edge case
