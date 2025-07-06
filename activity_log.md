@@ -143,3 +143,4 @@
 - `2025-06-25 14:41:27 +0530` — fix edge case
 - `2025-07-05 17:08:24 +0530` — add benchmark notes
 - `2025-07-05 17:59:27 +0530` — update notes
+- `2025-07-06 16:56:07 +0530` — update project cards and links
