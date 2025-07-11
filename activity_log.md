@@ -151,3 +151,4 @@
 - `2025-07-11 13:42:07 +0530` — minor cleanup
 - `2025-07-11 14:37:41 +0530` — clean up css utility classes
 - `2025-07-11 15:26:56 +0530` — clean up formatting
+- `2025-07-11 15:35:52 +0530` — simplify config handling
