@@ -173,3 +173,4 @@
 - `2025-07-23 18:44:16 +0530` — tighten validation checks
 - `2025-07-23 19:09:00 +0530` — misc updates
 - `2025-07-23 20:01:24 +0530` — compress static asset metadata
+- `2025-07-27 13:35:53 +0530` — tweak responsive mobile spacing
