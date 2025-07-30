@@ -174,3 +174,4 @@
 - `2025-07-23 19:09:00 +0530` — misc updates
 - `2025-07-23 20:01:24 +0530` — compress static asset metadata
 - `2025-07-27 13:35:53 +0530` — tweak responsive mobile spacing
+- `2025-07-30 18:27:59 +0530` — clean up css utility classes
