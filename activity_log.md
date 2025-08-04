@@ -176,3 +176,4 @@
 - `2025-07-27 13:35:53 +0530` — tweak responsive mobile spacing
 - `2025-07-30 18:27:59 +0530` — clean up css utility classes
 - `2025-08-04 18:54:07 +0530` — tighten validation checks
+- `2025-08-04 19:19:28 +0530` — add benchmark notes
