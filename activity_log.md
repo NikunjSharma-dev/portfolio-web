@@ -178,3 +178,4 @@
 - `2025-08-04 18:54:07 +0530` — tighten validation checks
 - `2025-08-04 19:19:28 +0530` — add benchmark notes
 - `2025-08-20 10:20:28 +0530` — reorganize module structure
+- `2025-08-20 10:36:11 +0530` — simplify config handling
