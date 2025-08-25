@@ -186,3 +186,4 @@
 - `2025-08-20 12:25:06 +0530` — misc updates
 - `2025-08-20 13:45:11 +0530` — update todo checklist
 - `2025-08-24 15:22:14 +0530` — misc updates
+- `2025-08-25 12:28:34 +0530` — clean up css utility classes
