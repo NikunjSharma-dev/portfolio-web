@@ -191,3 +191,4 @@
 - `2025-08-31 14:16:16 +0530` — update project cards and links
 - `2025-08-31 15:39:02 +0530` — improve error messages
 - `2025-08-31 16:17:58 +0530` — add benchmark notes
+- `2025-08-31 16:35:40 +0530` — fix edge case
