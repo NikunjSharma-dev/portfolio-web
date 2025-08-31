@@ -194,3 +194,4 @@
 - `2025-08-31 16:35:40 +0530` — fix edge case
 - `2025-08-31 17:40:11 +0530` — misc updates
 - `2025-08-31 17:59:25 +0530` — adjust logging output
+- `2025-08-31 18:55:23 +0530` — refactor helper logic
