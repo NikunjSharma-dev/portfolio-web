@@ -196,3 +196,4 @@
 - `2025-08-31 17:59:25 +0530` — adjust logging output
 - `2025-08-31 18:55:23 +0530` — refactor helper logic
 - `2025-08-31 19:37:04 +0530` — tweak responsive mobile spacing
+- `2025-08-31 20:30:13 +0530` — polish documentation notes
