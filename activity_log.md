@@ -192,3 +192,4 @@
 - `2025-08-31 15:39:02 +0530` — improve error messages
 - `2025-08-31 16:17:58 +0530` — add benchmark notes
 - `2025-08-31 16:35:40 +0530` — fix edge case
+- `2025-08-31 17:40:11 +0530` — misc updates
