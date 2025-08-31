@@ -193,3 +193,4 @@
 - `2025-08-31 16:17:58 +0530` — add benchmark notes
 - `2025-08-31 16:35:40 +0530` — fix edge case
 - `2025-08-31 17:40:11 +0530` — misc updates
+- `2025-08-31 17:59:25 +0530` — adjust logging output
