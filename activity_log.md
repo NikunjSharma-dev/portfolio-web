@@ -199,3 +199,4 @@
 - `2025-08-31 20:30:13 +0530` — polish documentation notes
 - `2025-08-31 21:22:30 +0530` — fix edge case
 - `2025-09-01 12:29:41 +0530` — tighten validation checks
+- `2025-09-01 13:09:05 +0530` — update project cards and links
