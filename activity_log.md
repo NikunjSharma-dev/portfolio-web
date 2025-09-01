@@ -203,3 +203,4 @@
 - `2025-09-01 14:39:27 +0530` — clean up formatting
 - `2025-09-01 15:47:45 +0530` — tighten validation checks
 - `2025-09-01 16:38:50 +0530` — minor cleanup
+- `2025-09-01 17:57:15 +0530` — reorganize module structure
