@@ -204,3 +204,4 @@
 - `2025-09-01 15:47:45 +0530` — tighten validation checks
 - `2025-09-01 16:38:50 +0530` — minor cleanup
 - `2025-09-01 17:57:15 +0530` — reorganize module structure
+- `2025-09-01 18:42:18 +0530` — update project cards and links
