@@ -198,3 +198,4 @@
 - `2025-08-31 19:37:04 +0530` — tweak responsive mobile spacing
 - `2025-08-31 20:30:13 +0530` — polish documentation notes
 - `2025-08-31 21:22:30 +0530` — fix edge case
+- `2025-09-01 12:29:41 +0530` — tighten validation checks
