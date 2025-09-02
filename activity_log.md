@@ -209,3 +209,4 @@
 - `2025-09-01 20:36:42 +0530` — update project cards and links
 - `2025-09-01 20:45:59 +0530` — clean up css utility classes
 - `2025-09-01 20:51:41 +0530` — update notes
+- `2025-09-02 15:58:43 +0530` — tweak responsive mobile spacing
