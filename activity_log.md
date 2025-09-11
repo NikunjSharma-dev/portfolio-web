@@ -214,3 +214,4 @@
 - `2025-09-03 12:08:41 +0530` — simplify config handling
 - `2025-09-03 17:49:11 +0530` — clean up css utility classes
 - `2025-09-11 14:13:14 +0530` — refactor helper logic
+- `2025-09-11 14:21:24 +0530` — polish documentation notes
