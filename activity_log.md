@@ -216,3 +216,4 @@
 - `2025-09-11 14:13:14 +0530` — refactor helper logic
 - `2025-09-11 14:21:24 +0530` — polish documentation notes
 - `2025-09-11 15:32:01 +0530` — update todo checklist
+- `2025-09-11 15:51:16 +0530` — refactor helper logic
