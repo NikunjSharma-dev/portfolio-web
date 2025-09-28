@@ -219,3 +219,4 @@
 - `2025-09-11 15:51:16 +0530` — refactor helper logic
 - `2025-09-16 20:46:24 +0530` — tweak responsive mobile spacing
 - `2025-09-28 13:09:31 +0530` — clean up css utility classes
+- `2025-09-28 13:37:57 +0530` — simplify config handling
