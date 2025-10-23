@@ -253,3 +253,4 @@
 - `2025-10-23 14:58:48 +0530` — update project cards and links
 - `2025-10-23 16:17:06 +0530` — tweak responsive mobile spacing
 - `2025-10-23 17:00:37 +0530` — clean up css utility classes
+- `2025-10-23 18:17:17 +0530` — add benchmark notes
