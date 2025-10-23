@@ -249,3 +249,4 @@
 - `2025-10-21 18:31:05 +0530` — refactor helper logic
 - `2025-10-23 13:05:09 +0530` — fix off-by-one bug
 - `2025-10-23 13:33:49 +0530` — update todo checklist
+- `2025-10-23 13:41:42 +0530` — refactor helper logic
