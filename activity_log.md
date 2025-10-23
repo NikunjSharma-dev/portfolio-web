@@ -251,3 +251,4 @@
 - `2025-10-23 13:33:49 +0530` — update todo checklist
 - `2025-10-23 13:41:42 +0530` — refactor helper logic
 - `2025-10-23 14:58:48 +0530` — update project cards and links
+- `2025-10-23 16:17:06 +0530` — tweak responsive mobile spacing
