@@ -247,3 +247,4 @@
 - `2025-10-21 16:24:14 +0530` — clean up formatting
 - `2025-10-21 17:19:25 +0530` — update project cards and links
 - `2025-10-21 18:31:05 +0530` — refactor helper logic
+- `2025-10-23 13:05:09 +0530` — fix off-by-one bug
