@@ -257,3 +257,4 @@
 - `2025-10-24 13:32:24 +0530` — improve error messages
 - `2025-10-24 14:12:39 +0530` — clean up css utility classes
 - `2025-10-24 14:36:45 +0530` — tighten validation checks
+- `2025-10-24 15:29:25 +0530` — update project cards and links
