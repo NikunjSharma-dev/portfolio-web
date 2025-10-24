@@ -254,3 +254,4 @@
 - `2025-10-23 16:17:06 +0530` — tweak responsive mobile spacing
 - `2025-10-23 17:00:37 +0530` — clean up css utility classes
 - `2025-10-23 18:17:17 +0530` — add benchmark notes
+- `2025-10-24 13:32:24 +0530` — improve error messages
