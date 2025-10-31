@@ -266,3 +266,4 @@
 - `2025-10-31 15:22:16 +0530` — misc updates
 - `2025-10-31 16:27:15 +0530` — update notes
 - `2025-10-31 17:24:28 +0530` — fix off-by-one bug
+- `2025-10-31 18:37:44 +0530` — update project cards and links
