@@ -267,3 +267,4 @@
 - `2025-10-31 16:27:15 +0530` — update notes
 - `2025-10-31 17:24:28 +0530` — fix off-by-one bug
 - `2025-10-31 18:37:44 +0530` — update project cards and links
+- `2026-08-03 16:08:26 +0530` — clean up css utility classes
