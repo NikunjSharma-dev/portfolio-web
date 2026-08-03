@@ -271,3 +271,4 @@
 - `2026-08-03 16:59:07 +0530` — minor cleanup
 - `2026-08-03 17:49:11 +0530` — clean up css utility classes
 - `2026-08-03 18:14:52 +0530` — simplify config handling
+- `2026-08-03 19:02:14 +0530` — tweak responsive mobile spacing
