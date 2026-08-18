@@ -283,3 +283,4 @@
 - `2026-08-18 14:00:28 +0530` — minor cleanup
 - `2026-08-18 14:10:06 +0530` — simplify config handling
 - `2026-08-18 15:36:21 +0530` — tighten validation checks
+- `2026-08-18 16:03:52 +0530` — add benchmark notes
