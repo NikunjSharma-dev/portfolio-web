@@ -287,3 +287,4 @@
 - `2026-08-18 17:08:16 +0530` — minor cleanup
 - `2026-08-27 11:18:15 +0530` — reorganize module structure
 - `2026-08-27 13:18:34 +0530` — improve error messages
+- `2026-08-27 14:29:12 +0530` — fix edge case
