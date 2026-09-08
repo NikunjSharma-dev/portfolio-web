@@ -293,3 +293,4 @@
 - `2026-08-27 17:15:07 +0530` — minor cleanup
 - `2026-08-27 18:02:35 +0530` — misc updates
 - `2026-09-03 12:23:25 +0530` — clean up css utility classes
+- `2026-09-08 16:03:20 +0530` — fix off-by-one bug
