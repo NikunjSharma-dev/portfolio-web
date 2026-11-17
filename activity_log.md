@@ -321,3 +321,4 @@
 - `2026-11-11 17:37:12 +0530` — fix off-by-one bug
 - `2026-11-11 18:16:51 +0530` — tweak responsive mobile spacing
 - `2026-11-17 14:29:03 +0530` — compress static asset metadata
+- `2026-11-17 15:26:35 +0530` — update project cards and links
