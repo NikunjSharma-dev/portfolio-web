@@ -327,3 +327,4 @@
 - `2026-11-17 16:48:32 +0530` — fix edge case
 - `2026-11-17 18:04:09 +0530` — update project cards and links
 - `2026-11-17 18:16:41 +0530` — refactor helper logic
+- `2026-12-02 11:18:54 +0530` — polish documentation notes
